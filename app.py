@@ -544,7 +544,7 @@ if check_password():
     st.sidebar.subheader("🎯 Target Control")
     
     # Hapa sasa unaset lengo mwenyewe kwenye Dashboard!
-    lengo_la_mwezi = st.sidebar.number_input("Weka Lengo la Mwezi (TZS)", value=900000, step=1000000)
+    lengo_la_mwezi = st.sidebar.number_input("Weka Lengo la Mwezi (TZS)", value=1700000, step=1000000)
     # 2. Piga hesabu ya asilimia (Hapa ndipo variable inatengenezwa sasa)
     # Hakikisha 'm1' imeshapigiwa hesabu juu, kama bado tumia: m1 = df['Total'].sum()
     asilimia_ya_lengo = (m1 / lengo_la_mwezi) * 100
